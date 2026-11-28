@@ -1,4 +1,4 @@
-package oops_practice;
+package oops_practice.encapsulation;
 
 public class MenuItem {
     

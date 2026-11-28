@@ -1,4 +1,4 @@
-package oops_practice;
+package oops_practice.encapsulation;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
