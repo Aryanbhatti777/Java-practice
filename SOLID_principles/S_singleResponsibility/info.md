@@ -1,0 +1,1 @@
+This is how we have to saperate each task according to team, department  etc. If we put all tasks which belongs to different team department or variety we break the S law of SOLID.
